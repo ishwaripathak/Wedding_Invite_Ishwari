@@ -165,7 +165,7 @@ export const messages = {
   processionSubtitle: ["Jaan Prasthan", "જાનનું પ્રસ્થાન", "बारात का प्रस्थान"],
   processionDescription: ["The wedding procession departs with joy and celebration.", "આનંદ અને ઉત્સાહ સાથે જાનનું પ્રસ્થાન.", "आनंद और उत्साह के साथ बारात का प्रस्थान।"],
   processionTime: ["9:00 AM", "સવારે 9:00", "सुबह 9:00"],
-  buffetTitle: ["Buffet Lunch", "સ્વરુચિ ભોજન", "स्वरुचि भोजन"],
+  buffetTitle: ["Lunch", "સ્વરુચિ ભોજન", "स्वरुचि भोजन"],
   buffetSubtitle: ["Swaruchi Bhojan", "લગ્નોત્સવનું ભોજન", "विवाह उत्सव का भोजन"],
   buffetDescription: ["Share a celebratory meal on our wedding day.", "અમારા લગ્નના દિવસે સાથે ભોજનનો આનંદ માણો.", "हमारे विवाह के दिन साथ भोजन का आनंद लें।"],
   buffetTime: ["12:30 PM", "બપોરે 12:30", "दोपहर 12:30"],

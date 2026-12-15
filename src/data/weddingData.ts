@@ -113,7 +113,7 @@ export const weddingData = {
   },
   {
     "key": "buffet",
-    "name": "Buffet Lunch",
+    "name": "Lunch",
     "subtitle": "Swaruchi Bhojan",
     "date": "16 January 2027",
     "day": "16",
