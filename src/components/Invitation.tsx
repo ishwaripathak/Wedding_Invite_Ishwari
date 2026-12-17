@@ -1,3 +1,28 @@
 import {useLanguage,useWeddingData} from '../i18n';
 import { Ganesh, Ornament, Reveal, Lotus } from './Shared';
-export default function Invitation() {const d=useWeddingData();const {t}=useLanguage();return <section id="invitation" className="invitation section-pad"><Lotus className="corner-lotus left"/><Lotus className="corner-lotus right"/><Reveal><Ganesh/><p className="sanskrit" lang="sa">॥ श्री गणेशाय नमः ॥</p><p className="eyebrow gold">{t('together')}</p><p className="family-names">{d.families.bride} <span>&</span> {d.families.groom}</p><p className="invitation-copy">{d.invitation}</p><p className="script-word">{t('invite')}</p><h2 className="couple-names">{d.bride}<span>&</span>{d.groom}</h2><Ornament/><p className="small-copy">{t('lifetime')}</p></Reveal></section>}
+export default function Invitation() {
+  const d=useWeddingData();const {t}=useLanguage();
+  return <section id="invitation" className="invitation section-pad">
+    <Lotus className="corner-lotus left"/><Lotus className="corner-lotus right"/>
+    <Reveal>
+      <div className="pathak-invocations"><p>{t('tuljaInvocation')}</p><div><Ganesh/><p className="sanskrit" lang="sa">॥ श्री गणेशाय नमः ॥</p></div><p>{t('dattaInvocation')}</p></div>
+      <p className="eyebrow gold">{t('mangalParinay')}</p>
+      <p className="family-names">{t('dearGuests')}</p>
+      <p className="invitation-copy pathak-copy">{d.invitation}</p>
+      <p className="invitation-copy pathak-copy">{t('pathakBrideLineage')}</p>
+      <h2 className="couple-names">{d.bride}</h2>
+      <p className="script-word">{t('weds')}</p>
+      <h2 className="couple-names">{d.groom}</h2>
+      <p className="invitation-copy pathak-copy">{t('pathakGroomLineage')}</p>
+      <p className="invitation-copy pathak-copy">{t('pathakWeddingInvitation')}</p>
+      <div className="pathak-family-groups">
+        <details className="pathak-dropdown"><summary>{t('pathakAffectionate')}</summary><ul>{(['pathakMember1','pathakMember2','pathakMember3','pathakMember4','pathakMember5','pathakMember6','pathakMember7','pathakMember8','pathakMember9','pathakMember10'] as const).map(key=><li key={key}>{t(key)}</li>)}</ul></details>
+        <details className="pathak-dropdown"><summary>{t('pathakHeaven')}</summary><p>{t('pathakHeavenName')}</p></details>
+        <details className="pathak-dropdown"><summary>{t('pathakMaternal')}</summary><ul>{(['pathakMaternal1','pathakMaternal2','pathakMaternal3','pathakMaternal4'] as const).map(key=><li key={key}>{t(key)}</li>)}</ul></details>
+        <details className="pathak-dropdown"><summary>{t('pathakJoyCalls')}</summary><ul>{(['pathakJoy1','pathakJoy2','pathakJoy3'] as const).map(key=><li key={key}>{t(key)}</li>)}</ul></details>
+      </div>
+      <p className="family-names">{t('pathakWelcome')}</p>
+      <Ornament/>
+    </Reveal>
+  </section>;
+}

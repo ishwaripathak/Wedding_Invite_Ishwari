@@ -137,3 +137,19 @@ input,textarea,button{scroll-margin-bottom:110px}
 
 /* Separate the two celebration days with the invitation gold. */
 .event-day{max-width:1280px;margin:36px auto 0}.event-day .event-grid{margin:22px auto 0}.event-day-divider{border:0;border-top:1px solid #c4a36b99;margin:44px 0 32px}.event-day-label{margin:0}
+
+/* Invitation details from the Pathak family invitation. */
+.pathak-invocations{display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px;align-items:center;max-width:1000px;margin:0 auto 32px;color:var(--gold);font-size:clamp(16px,2vw,24px)}
+.pathak-invocations .sanskrit{margin-bottom:0;font-size:clamp(16px,2vw,24px)}
+.invitation .pathak-copy{max-width:900px;margin:24px auto;line-height:1.7}
+.pathak-family-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;max-width:1100px;margin:36px auto;align-items:start}
+.pathak-dropdown{border:1px solid var(--gold);border-radius:4px;color:var(--maroon);min-width:0}
+.pathak-dropdown summary{cursor:pointer;padding:18px 16px;font-size:clamp(22px,2.5vw,30px);line-height:1.4}
+.pathak-dropdown summary:focus-visible{outline:3px solid var(--maroon);outline-offset:3px}
+.pathak-dropdown ul{list-style:none;margin:0;padding:20px;display:grid;gap:12px}
+.pathak-dropdown li,.pathak-dropdown>p{font-size:clamp(18px,1.8vw,24px);line-height:1.6}
+.pathak-dropdown>p{padding:20px;margin:0}
+.pathak-dropdown[open] summary{border-bottom:1px solid #b5965a50}
+.pathak-location-details{max-width:900px;margin:28px auto 0;text-align:center;font-size:clamp(20px,2vw,28px);line-height:1.7}
+.pathak-location-details h3{font-size:clamp(28px,3vw,38px);margin:22px 0 10px}
+@media(max-width:600px){.pathak-family-groups{grid-template-columns:1fr}.pathak-invocations{gap:8px;font-size:14px}.pathak-invocations .sanskrit{font-size:14px}}
