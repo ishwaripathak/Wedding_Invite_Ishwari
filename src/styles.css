@@ -150,6 +150,13 @@ input,textarea,button{scroll-margin-bottom:110px}
 .pathak-dropdown li,.pathak-dropdown>p{font-size:clamp(18px,1.8vw,24px);line-height:1.6}
 .pathak-dropdown>p{padding:20px;margin:0}
 .pathak-dropdown[open] summary{border-bottom:1px solid #b5965a50}
+.pathak-heaven{grid-column:1/-1;border-color:#cba653;box-shadow:0 0 16px #d5af5933}
+.pathak-heaven summary{position:relative;background:linear-gradient(110deg,#d5af5914,transparent 45%,#d5af5924)}
+.pathak-sparkles{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.pathak-sparkles i{position:absolute;top:-12px;width:8px;height:8px;background:#d8ad47;clip-path:polygon(50% 0,62% 37%,100% 50%,62% 63%,50% 100%,38% 63%,0 50%,38% 37%);animation:pathak-gold-fall 5s linear infinite;opacity:0}
+.pathak-sparkles i:nth-child(1){left:5%;animation-delay:-.5s}.pathak-sparkles i:nth-child(2){left:23%;width:5px;height:5px;animation-delay:-2.8s}.pathak-sparkles i:nth-child(3){left:40%;animation-delay:-1.5s}.pathak-sparkles i:nth-child(4){left:60%;width:6px;height:6px;animation-delay:-3.9s}.pathak-sparkles i:nth-child(5){left:77%;animation-delay:-.9s}.pathak-sparkles i:nth-child(6){left:95%;width:5px;height:5px;animation-delay:-3.2s}
+@keyframes pathak-gold-fall{0%{top:-12px;opacity:0;transform:translateX(-3px) rotate(0deg)}15%{opacity:.85}50%{transform:translateX(4px) rotate(80deg)}85%{opacity:.7}100%{top:100%;opacity:0;transform:translateX(-2px) rotate(160deg)}}
+@media(prefers-reduced-motion:reduce){.pathak-sparkles i{top:5px;opacity:.7;transform:none;animation:none}}
 .pathak-location-details{max-width:900px;margin:28px auto 0;text-align:center;font-size:clamp(20px,2vw,28px);line-height:1.7}
 .pathak-location-details h3{font-size:clamp(28px,3vw,38px);margin:22px 0 10px}
 @media(max-width:600px){.pathak-family-groups{grid-template-columns:1fr}.pathak-invocations{gap:8px;font-size:14px}.pathak-invocations .sanskrit{font-size:14px}}
