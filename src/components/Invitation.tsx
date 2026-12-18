@@ -1,5 +1,8 @@
 import {useLanguage,useWeddingData} from '../i18n';
 import { Ganesh, Ornament, Reveal, Lotus } from './Shared';
+function GoldenSparkles() {
+  return <span className="pathak-sparkles" aria-hidden="true"><i/><i/><i/><i/><i/><i/></span>;
+}
 export default function Invitation() {
   const d=useWeddingData();const {t}=useLanguage();
   return <section id="invitation" className="invitation section-pad">
@@ -16,10 +19,10 @@ export default function Invitation() {
       <p className="invitation-copy pathak-copy">{t('pathakGroomLineage')}</p>
       <p className="invitation-copy pathak-copy">{t('pathakWeddingInvitation')}</p>
       <div className="pathak-family-groups">
-        <details className="pathak-dropdown"><summary>{t('pathakAffectionate')}</summary><ul>{(['pathakMember1','pathakMember2','pathakMember3','pathakMember4','pathakMember5','pathakMember6','pathakMember7','pathakMember8','pathakMember9','pathakMember10'] as const).map(key=><li key={key}>{t(key)}</li>)}</ul></details>
-        <details className="pathak-dropdown"><summary>{t('pathakMaternal')}</summary><ul>{(['pathakMaternal1','pathakMaternal2','pathakMaternal3','pathakMaternal4'] as const).map(key=><li key={key}>{t(key)}</li>)}</ul></details>
-        <details className="pathak-dropdown"><summary>{t('pathakJoyCalls')}</summary><ul>{(['pathakJoy1','pathakJoy2','pathakJoy3'] as const).map(key=><li key={key}>{t(key)}</li>)}</ul></details>
-        <details className="pathak-dropdown pathak-heaven"><summary>{t('pathakHeaven')}<span className="pathak-sparkles" aria-hidden="true"><i/><i/><i/><i/><i/><i/></span></summary><p>{t('pathakHeavenName')}</p></details>
+        <details className="pathak-dropdown"><summary>{t('pathakAffectionate')}<GoldenSparkles/></summary><ul>{(['pathakMember1','pathakMember2','pathakMember3','pathakMember4','pathakMember5','pathakMember6','pathakMember7','pathakMember8','pathakMember9','pathakMember10'] as const).map(key=><li key={key}>{t(key)}</li>)}</ul></details>
+        <details className="pathak-dropdown"><summary>{t('pathakMaternal')}<GoldenSparkles/></summary><ul>{(['pathakMaternal1','pathakMaternal2','pathakMaternal3','pathakMaternal4'] as const).map(key=><li key={key}>{t(key)}</li>)}</ul></details>
+        <details className="pathak-dropdown"><summary>{t('pathakJoyCalls')}<GoldenSparkles/></summary><ul>{(['pathakJoy1','pathakJoy2','pathakJoy3'] as const).map(key=><li key={key}>{t(key)}</li>)}</ul></details>
+        <details className="pathak-dropdown pathak-heaven"><summary>{t('pathakHeaven')}<GoldenSparkles/></summary><p>{t('pathakHeavenName')}</p></details>
       </div>
       <p className="family-names">{t('pathakWelcome')}</p>
       <Ornament/>
