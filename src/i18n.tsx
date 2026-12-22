@@ -25,8 +25,8 @@ export function useLanguage() {
 }
 export function useWeddingData() {
   const {t} = useLanguage();
-  const altKeys = ['photoCoupleAlt', 'photoFamilyOneAlt', 'photoFamilyTwoAlt'] as const;
-  const captionKeys = ['photoCoupleCaption', 'photoFamilyOneCaption', 'photoFamilyTwoCaption'] as const;
+  const altKeys = ['photoCoupleAlt', 'photoFamilyTwoAlt', 'photoFamilyOneAlt'] as const;
+  const captionKeys = ['photoCoupleCaption', 'photoFamilyTwoCaption', 'photoFamilyOneCaption'] as const;
   return {
     ...weddingData,
     groom: t('groom'), bride: t('bride'), groomFull: t('groomFull'), brideFull: t('brideFull'),
