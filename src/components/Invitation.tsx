@@ -11,7 +11,7 @@ export default function Invitation() {
       <div className="pathak-invocations">
         <div className="devotional-invocation"><p>{t('tuljaInvocation')}</p><img className="devotional-photo" src="./devotional/tulja-bhavani-ranu.jpg" alt={t('tuljaInvocation')} width="1054" height="705" loading="lazy"/></div>
         <div className="ganesh-invocation"><Ganesh/><p className="sanskrit" lang="sa">॥ श्री गणेशाय नमः ॥</p></div>
-        <div className="devotional-invocation"><p>{t('dattaInvocation')}</p><img className="devotional-photo" src="./devotional/gurudatt-maharaj.jpg" alt="Sadguru Shri Datt Maharaj (Dattatreya)" width="543" height="732" loading="lazy"/></div>
+        <div className="devotional-invocation"><p>{t('dattaInvocation')}</p><img className="devotional-photo" src="./devotional/gurudatt-maharaj.png" alt="Sadguru Shri Datt Maharaj (Dattatreya)" width="386" height="518" loading="lazy"/></div>
       </div>
       <p className="eyebrow gold">{t('mangalParinay')}</p>
       <p className="family-names">{t('dearGuests')}</p>

@@ -48,6 +48,6 @@ Fonts load from Google Fonts, with local serif and sans-serif fallbacks. Other d
 ## Devotional image sources
 
 - Shri Tulja Bhavani Maa, Ranu, Gujarat: https://the-newsplus.com/blog/devotees-thronged-ranu-bhavani-mata-mandir-on-navratri
-- Shri Dattaguru devotional image: https://dattaguru.myarpan.in/post/23/
+- Shri Dattaguru devotional image: provided by the family.
 
 Images are served locally from `public/devotional/` and displayed without cropping.
