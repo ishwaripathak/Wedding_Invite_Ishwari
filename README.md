@@ -33,7 +33,7 @@ optional-email version described in the setup guide.
 
 ## Personalize
 
-All wedding information and asset references live in `src/data/weddingData.ts`. On Friday, January 15, 2027: Mandap Muhurat is at 9 AM, lunch at noon, Mameru at 3 PM, Haldi at 5 PM, and Sangeet at 6:30 PM. On Saturday, January 16: the wedding procession departs at 9 AM, Hasta Melap is at 12:15 PM, and buffet lunch is at 12:30 PM. The countdown and calendar export follow these confirmed start times; no end times are assumed. All times are India time (IST). Unspecified logistics remain visibly pending rather than invented.
+All wedding information and asset references live in `src/data/weddingData.ts`. On Friday, January 15, 2027: Ganesh Sthapan is at 8 AM, lunch at noon, and Sangeet at 7:30 PM. On Saturday, January 16: the wedding procession departs at 9 AM, Hasta Melap is at 12:15 PM, and buffet lunch is at 12:30 PM. The countdown and calendar export follow these confirmed start times; no end times are assumed. All times are India time (IST). Unspecified logistics remain visibly pending rather than invented.
 
 - Set `templeArtwork` to a transparent image URL or a file in `public/`. The hero uses `public/temple.png`, a transparent temple asset prepared from the supplied screenshot. The original local SVG remains available as a fallback. Both image halves use the same source, clipped at the exact center; their scroll transforms open a glowing portal with no scroll locking or artificial runway. Reduced-motion preferences keep the artwork static.
 - Replace `photos` with personal image paths and meaningful alternative text. Without photos, the carousel displays clearly labeled illustrated placeholders.
@@ -44,3 +44,10 @@ All wedding information and asset references live in `src/data/weddingData.ts`. 
 - `index.html` contains static sharing metadata so WhatsApp and other link-preview crawlers do not need JavaScript. The 1200×630 image at `public/wedding-preview.png` uses a full HTTPS URL under the GitHub Pages project path. The original image and editable SVG remain at `public/social-card.png` and `public/social-card.svg`. If the site address changes, update the canonical, Open Graph and image URLs together. After changing a preview, share a fresh URL query such as `?share=wedding-v1` and allow WhatsApp to load the card before sending; existing cached messages may retain their earlier preview.
 
 Fonts load from Google Fonts, with local serif and sans-serif fallbacks. Other default visuals are local SVG assets; no third-party stock photography is used. An archived original portfolio page remains at `gemini-code-1782063047351.html`.
+
+## Devotional image sources
+
+- Shri Tulja Bhavani Maa, Ranu, Gujarat: https://the-newsplus.com/blog/devotees-thronged-ranu-bhavani-mata-mandir-on-navratri
+- Shri Dattaguru devotional image: https://dattaguru.myarpan.in/post/23/
+
+Images are served locally from `public/devotional/` and displayed without cropping.

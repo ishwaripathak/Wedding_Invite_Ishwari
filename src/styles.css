@@ -159,3 +159,9 @@ input,textarea,button{scroll-margin-bottom:110px}
 .pathak-location-details{max-width:900px;margin:28px auto 0;text-align:center;font-size:clamp(20px,2vw,28px);line-height:1.7}
 .pathak-location-details h3{font-size:clamp(28px,3vw,38px);margin:22px 0 10px}
 @media(max-width:600px){.pathak-family-groups{grid-template-columns:1fr}.pathak-invocations{gap:8px;font-size:14px}.pathak-invocations .sanskrit{font-size:14px}}
+
+/* Devotional images remain fully visible beneath their invocation titles. */
+.devotional-invocation{min-width:0;display:flex;flex-direction:column;align-items:center;gap:14px}
+.devotional-invocation>p{margin:0;min-height:2.8em;display:flex;align-items:center;justify-content:center}
+.devotional-photo{display:block;width:100%;max-width:250px;height:240px;object-fit:contain;background:rgba(255,255,255,.035);border:1px solid rgba(197,159,87,.45);border-radius:14px;padding:8px;box-shadow:0 12px 32px rgba(0,0,0,.16)}
+@media(max-width:600px){.pathak-invocations{grid-template-columns:1fr 1fr;gap:22px 14px;font-size:16px}.ganesh-invocation{grid-column:1/-1;grid-row:1}.devotional-photo{height:190px;padding:5px}.devotional-invocation>p{min-height:3em}.pathak-invocations .sanskrit{font-size:16px}}

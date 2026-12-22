@@ -8,11 +8,14 @@ export default function Invitation() {
   return <section id="invitation" className="invitation section-pad">
     <Lotus className="corner-lotus left"/><Lotus className="corner-lotus right"/>
     <Reveal>
-      <div className="pathak-invocations"><p>{t('tuljaInvocation')}</p><div><Ganesh/><p className="sanskrit" lang="sa">॥ श्री गणेशाय नमः ॥</p></div><p>{t('dattaInvocation')}</p></div>
+      <div className="pathak-invocations">
+        <div className="devotional-invocation"><p>{t('tuljaInvocation')}</p><img className="devotional-photo" src="./devotional/tulja-bhavani-ranu.jpg" alt={t('tuljaInvocation')} width="1054" height="705" loading="lazy"/></div>
+        <div className="ganesh-invocation"><Ganesh/><p className="sanskrit" lang="sa">॥ श्री गणेशाय नमः ॥</p></div>
+        <div className="devotional-invocation"><p>{t('dattaInvocation')}</p><img className="devotional-photo" src="./devotional/gurudatt-maharaj.jpg" alt="Sadguru Shri Datt Maharaj (Dattatreya)" width="543" height="732" loading="lazy"/></div>
+      </div>
       <p className="eyebrow gold">{t('mangalParinay')}</p>
       <p className="family-names">{t('dearGuests')}</p>
       <p className="invitation-copy pathak-copy">{d.invitation}</p>
-      <p className="invitation-copy pathak-copy">{t('pathakBrideLineage')}</p>
       <h2 className="couple-names">{d.bride}</h2>
       <p className="script-word">{t('weds')}</p>
       <h2 className="couple-names">{d.groom}</h2>
