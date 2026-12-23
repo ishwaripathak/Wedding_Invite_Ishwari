@@ -137,6 +137,7 @@ input,textarea,button{scroll-margin-bottom:110px}
 
 /* Separate the two celebration days with the invitation gold. */
 .event-day{max-width:1280px;margin:36px auto 0}.event-day .event-grid{margin:22px auto 0}.event-day-divider{border:0;border-top:1px solid #c4a36b99;margin:44px 0 32px}.event-day-label{margin:0}
+.event-day .event-card:nth-child(2):last-child{grid-column:auto}
 
 /* Invitation details from the Pathak family invitation. */
 .pathak-invocations{display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px;align-items:center;max-width:1000px;margin:0 auto 32px;color:var(--gold);font-size:clamp(16px,2vw,24px)}
