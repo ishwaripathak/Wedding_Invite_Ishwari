@@ -8,7 +8,7 @@ export const weddingData = {
   dateParts: { day: '16', month: 'January', year: '2027', weekday: 'Saturday', time: '12:15 PM', timezone: 'IST' },
   calendar: { start: '20270116T064500Z', uid: 'sagar-ishwari-20270116@wedding' },
   engagementNote: "The celebrations begin with Ganesh Sthapan on Friday, 15 January at 8:00 AM IST.",
-  invitation: "With great joy, and with the blessings of Sadguru Shri Datt Maharaj and our family kuldevi Shri Tulja Bhavani Maa, we are delighted to announce the wedding of the beloved daughter of Smt. Priti and Shri Dhiresh Nanalal Pathak.",
+  invitation: "With the blessings of Sadguru Shri Datt Maharaj and our family kuldevi Shri Tulja Bhavani Maa, we are delighted to announce the wedding of the beloved daughter of Smt. Priti and Shri Dhiresh Nanalal Pathak.",
   families: { groom: 'The Dave family', bride: 'The Pathak family' },
   venue: {
     name: 'Agrasen Foundation',
@@ -36,18 +36,6 @@ export const weddingData = {
     "time": "8:00 AM",
     "startISO": "2027-01-15T08:00:00+05:30",
     "description": "An auspicious beginning",
-    "icon": "sun",
-    "dress": "traditionalDress"
-  },
-  {
-    "key": "lunch",
-    "name": "Lunch",
-    "subtitle": "Bhojan Samarambh",
-    "date": "15 January 2027",
-    "day": "15",
-    "time": "12:00 PM",
-    "startISO": "2027-01-15T12:00:00+05:30",
-    "description": "Bhojan Samarambh",
     "icon": "sun",
     "dress": "traditionalDress"
   },

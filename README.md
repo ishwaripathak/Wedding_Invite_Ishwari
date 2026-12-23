@@ -33,7 +33,7 @@ optional-email version described in the setup guide.
 
 ## Personalize
 
-All wedding information and asset references live in `src/data/weddingData.ts`. On Friday, January 15, 2027: Ganesh Sthapan is at 8 AM, lunch at noon, and Sangeet at 7:30 PM. On Saturday, January 16: the wedding procession departs at 9 AM, Hasta Melap is at 12:15 PM, and buffet lunch is at 12:30 PM. The countdown and calendar export follow these confirmed start times; no end times are assumed. All times are India time (IST). Unspecified logistics remain visibly pending rather than invented.
+All wedding information and asset references live in `src/data/weddingData.ts`. On Friday, January 15, 2027: Ganesh Sthapan is at 8 AM and Sangeet at 7:30 PM. On Saturday, January 16: the wedding procession departs at 9 AM, Hasta Melap is at 12:15 PM, and buffet lunch is at 12:30 PM. The countdown and calendar export follow these confirmed start times; no end times are assumed. All times are India time (IST). Unspecified logistics remain visibly pending rather than invented.
 
 - Set `templeArtwork` to a transparent image URL or a file in `public/`. The hero uses `public/temple.png`, a transparent temple asset prepared from the supplied screenshot. The original local SVG remains available as a fallback. Both image halves use the same source, clipped at the exact center; their scroll transforms open a glowing portal with no scroll locking or artificial runway. Reduced-motion preferences keep the artwork static.
 - Replace `photos` with personal image paths and meaningful alternative text. Without photos, the carousel displays clearly labeled illustrated placeholders.
