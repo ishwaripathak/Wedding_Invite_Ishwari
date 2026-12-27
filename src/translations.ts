@@ -5,7 +5,7 @@ export const messages = {
   navigation: ['Main navigation', 'મુખ્ય નેવિગેશન', 'मुख्य नेविगेशन'],
   home: ['Ishwari and Sagar home', 'ઈશ્વરી અને સાગરનું મુખ્ય પાનું', 'ईश्वरी और सागर का मुख्य पृष्ठ'],
   savedSeat: ['We saved you a seat', 'તમારી રાહ જોઈ રહ્યા છીએ', 'हमें आपका इंतज़ार है'],
-  celebration: ['Wedding of', 'લગ્ન સમારોહ', 'विवाह समारोह'],
+  celebration: ['Subh Lagan', 'શુભ લગ્ન', 'शुभ लग्न'],
   weds: ['weds', 'સંગ', 'संग'],
   scroll: ['Scroll to explore', 'આગળ જોવા નીચે જાઓ', 'आगे देखने के लिए नीचे जाएँ'],
   templeAlt: ['An ivory and gold wedding mandap with domes, garlands and bells', 'ગુંબજ, ફૂલમાળા અને ઘંટડીઓથી સજેલો સફેદ અને સોનેરી લગ્નમંડપ', 'गुंबद, फूलमालाओं और घंटियों से सजा सफेद और सुनहरा विवाह मंडप'],
