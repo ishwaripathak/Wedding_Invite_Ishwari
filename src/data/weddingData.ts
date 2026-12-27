@@ -7,7 +7,7 @@ export const weddingData = {
   date: '2027-01-16T12:15:00+05:30', dateLabel: '16 January 2027',
   dateParts: { day: '16', month: 'January', year: '2027', weekday: 'Saturday', time: '12:15 PM', timezone: 'IST' },
   calendar: { start: '20270116T064500Z', uid: 'sagar-ishwari-20270116@wedding' },
-  engagementNote: "The celebrations begin with Ganesh Sthapan on Friday, 15 January at 9:00 AM IST.",
+  engagementNote: "The celebrations begin with Haldi on Friday, 15 January at 4:00 PM IST.",
   invitation: "With the blessings of Sadguru Shri Datt Maharaj and our family kuldevi Shri Tulja Bhavani Maa, we are delighted to announce the wedding of the beloved daughter of Smt. Priti and Shri Dhiresh Nanalal Pathak.",
   families: { groom: 'The Dave family', bride: 'The Pathak family' },
   venue: {
@@ -28,16 +28,16 @@ export const weddingData = {
   story: 'Some journeys lead you somewhere. Ours led us to each other. With full hearts and our favourite people by our side, we’re beginning the most beautiful chapter yet.',
   events: [
   {
-    "key": "ganesh",
-    "name": "Ganesh Sthapan",
-    "subtitle": "An auspicious beginning",
+    "key": "haldi",
+    "name": "Haldi",
+    "subtitle": "A little sunshine, a lot of love",
     "date": "15 January 2027",
     "day": "15",
-    "time": "9:00 AM",
-    "startISO": "2027-01-15T09:00:00+05:30",
-    "description": "An auspicious beginning",
-    "icon": "sun",
-    "dress": "traditionalDress"
+    "time": "4:00 PM",
+    "startISO": "2027-01-15T16:00:00+05:30",
+    "description": "A little sunshine, a lot of love",
+    "icon": "flower",
+    "dress": "haldiDress"
   },
   {
     "key": "sangeet",
