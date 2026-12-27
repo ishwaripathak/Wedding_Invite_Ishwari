@@ -7,7 +7,7 @@ export const weddingData = {
   date: '2027-01-16T12:15:00+05:30', dateLabel: '16 January 2027',
   dateParts: { day: '16', month: 'January', year: '2027', weekday: 'Saturday', time: '12:15 PM', timezone: 'IST' },
   calendar: { start: '20270116T064500Z', uid: 'sagar-ishwari-20270116@wedding' },
-  engagementNote: "The celebrations begin with Ganesh Sthapan on Friday, 15 January at 8:00 AM IST.",
+  engagementNote: "The celebrations begin with Ganesh Sthapan on Friday, 15 January at 9:00 AM IST.",
   invitation: "With the blessings of Sadguru Shri Datt Maharaj and our family kuldevi Shri Tulja Bhavani Maa, we are delighted to announce the wedding of the beloved daughter of Smt. Priti and Shri Dhiresh Nanalal Pathak.",
   families: { groom: 'The Dave family', bride: 'The Pathak family' },
   venue: {
@@ -33,8 +33,8 @@ export const weddingData = {
     "subtitle": "An auspicious beginning",
     "date": "15 January 2027",
     "day": "15",
-    "time": "8:00 AM",
-    "startISO": "2027-01-15T08:00:00+05:30",
+    "time": "9:00 AM",
+    "startISO": "2027-01-15T09:00:00+05:30",
     "description": "An auspicious beginning",
     "icon": "sun",
     "dress": "traditionalDress"
@@ -50,18 +50,6 @@ export const weddingData = {
     "description": "An evening to remember",
     "icon": "music",
     "dress": "festiveDress"
-  },
-  {
-    "key": "procession",
-    "name": "Wedding Procession",
-    "subtitle": "Jaan Prasthan",
-    "date": "16 January 2027",
-    "day": "16",
-    "time": "9:00 AM",
-    "startISO": "2027-01-16T09:00:00+05:30",
-    "description": "Jaan Prasthan",
-    "icon": "sun",
-    "dress": "weddingDress"
   },
   {
     "key": "wedding",
